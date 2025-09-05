@@ -25,7 +25,7 @@ public class TicketMachine
     {
         price = cost;
         balance = 0;
-        total = 0;
+        total = 1000000;
     }
 
     /**
